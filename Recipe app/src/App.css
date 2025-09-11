@@ -1,0 +1,16 @@
+body {
+  display: flex;
+  grid-template-columns: auto;
+  margin: 20px 45% 0 45%;
+  justify-items: center;
+  align-items: center;
+}
+.MP {
+  display: grid;
+  grid-template-columns: auto;
+  gap: 10px;
+  justify-items: center;
+}
+.MP > div:hover {
+  cursor: pointer;
+}
