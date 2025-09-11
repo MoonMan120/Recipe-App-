@@ -1,2 +1,2 @@
-# Recipe-App-
-Testing AI to create a recipe app
+# Recipe-App
+Simple interface for a recipe app
